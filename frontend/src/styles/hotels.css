@@ -1,0 +1,86 @@
+.hotels-header {
+  background: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.85)),
+    url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1800&q=80')
+      center/cover no-repeat;
+  color: #ffffff;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.hotels-header h1 {
+  font-family: var(--font-serif);
+  font-size: 3rem;
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+.hotel-booking-box {
+  background-color: #ffffff;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--slate-200);
+  box-shadow: var(--shadow-lg);
+  padding: 32px;
+  position: sticky;
+  top: 96px;
+}
+
+.room-card {
+  border: 1.5px solid var(--slate-200);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  margin-bottom: 20px;
+  transition: all var(--transition-normal);
+  background-color: #ffffff;
+  display: grid;
+  grid-template-columns: 200px 1fr auto;
+  gap: 24px;
+  align-items: center;
+}
+
+.room-card:hover {
+  border-color: var(--primary-300);
+  box-shadow: var(--shadow-md);
+}
+
+.room-card.selected {
+  border-color: var(--primary-600);
+  background-color: var(--primary-50);
+}
+
+.amenity-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: var(--radius-full);
+  background-color: var(--slate-100);
+  color: var(--slate-700);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.date-selector-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.stay-notice {
+  background-color: var(--warning-bg);
+  color: var(--warning);
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .room-card {
+    grid-template-columns: 1fr;
+  }
+}
